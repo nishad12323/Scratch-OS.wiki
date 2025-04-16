@@ -10,6 +10,6 @@ This is the easiest and fastest way to download Scratch OS.
 Make sure you're on the **_code_** tab.  
 
 ## Step 2: Click **_Code_**
-Then click **_Download ZIP_*  
+Then click **_Download ZIP_**  
 
 ![image](https://github.com/user-attachments/assets/0103d4c0-b57a-42dd-a67e-6a5b6ffeb134)
