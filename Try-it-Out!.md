@@ -1,12 +1,12 @@
-Scratch OS is open-source and free to anyone to try out! There are many ways to use Scratch OS.
+[Scratch OS](https://github.com/nishad12323/Scratch-OS/wiki) is open-source and free to anyone to try out! There are many ways to use Scratch OS](https://github.com/nishad12323/Scratch-OS/wiki).
 
 # Method 1: Online Scratch
-Scratch OS is available online at [here](https://scratch.mit.edu/projects/694192503/). You can try it out and support my account!
+Scratch OS](https://github.com/nishad12323/Scratch-OS/wiki) is available online at [here](https://scratch.mit.edu/projects/694192503/). You can try it out and support my account!
 
 # Method 2: Download ZIP
-This is the easiest and fastest way to download Scratch OS.
+This is the easiest and fastest way to download Scratch OS](https://github.com/nishad12323/Scratch-OS/wiki).
 
-## Step 1: Go to the main GitHub repo page
+## Step 1: Go to the main [GitHub repo page](https://github.com/nishad12323/Scratch-OS)
 Make sure you're on the **_code_** tab.  
 
 ## Step 2: Click **_Code_**
