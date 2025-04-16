@@ -14,5 +14,6 @@ Then click **_Download ZIP_**
 
 ![image](https://github.com/user-attachments/assets/0103d4c0-b57a-42dd-a67e-6a5b6ffeb134)
 
-## Step 3: Rename the file to `Scratch-OS.**sb3**`
+## Step 3: Rename the file to `Scratch-OS.sb3`
+Then, you can upload it to Scratch and begin using it.
 
