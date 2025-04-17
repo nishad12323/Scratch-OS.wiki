@@ -13,4 +13,4 @@ ncat
 
 ### Example:
 
-`neww -popup;` `ncat` - This would create a clickable cat in a popup [window](https://github.com/nishad12323/Scratch-OS/wiki/Neww) with its score displayed.
+* `neww -popup;` `ncat` - This would create a clickable cat in a popup [window](https://github.com/nishad12323/Scratch-OS/wiki/Neww) with its score displayed.
