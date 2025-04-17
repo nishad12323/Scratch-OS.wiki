@@ -16,4 +16,5 @@ ncat
 ```
 neww -popup
 ncat
-``` - This would create a clickable cat in a popup [window](https://github.com/nishad12323/Scratch-OS/wiki/Neww) with its score displayed.
+```
+This would create a clickable cat in a popup [window](https://github.com/nishad12323/Scratch-OS/wiki/Neww) with its score displayed.
