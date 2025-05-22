@@ -50,3 +50,10 @@ neww -popup
 neww -popup
 ```
 This will close the first popup window and open a new one.
+
+---
+```
+neww -popup
+ncat
+```
+This will create a popup window with a Cat Clicker inside it.
